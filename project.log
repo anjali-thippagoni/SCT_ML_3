@@ -1,0 +1,37 @@
+2026-06-12 10:44:10,263 [INFO] Logging initialized successfully.
+2026-06-12 10:44:10,264 [INFO] Loading training dataset...
+2026-06-12 10:44:10,265 [INFO] Scanning directory: C:\Users\ADMIN\Cats vs Dogs Classifier using SVM\dataset\train
+2026-06-12 10:44:10,265 [INFO] Detected subfolder layout ('cats/' and 'dogs/').
+2026-06-12 10:44:10,266 [INFO] Found 80 images in cats subfolder.
+2026-06-12 10:44:11,450 [INFO] Found 80 images in dogs subfolder.
+2026-06-12 10:44:12,640 [INFO] Loaded a total of 160 preprocessed images. Feature shape: (160, 4096)
+2026-06-12 10:44:12,641 [INFO] Loading testing dataset...
+2026-06-12 10:44:12,641 [INFO] Scanning directory: C:\Users\ADMIN\Cats vs Dogs Classifier using SVM\dataset\test
+2026-06-12 10:44:12,641 [INFO] Detected subfolder layout ('cats/' and 'dogs/').
+2026-06-12 10:44:12,642 [INFO] Found 20 images in cats subfolder.
+2026-06-12 10:44:12,942 [INFO] Found 20 images in dogs subfolder.
+2026-06-12 10:44:13,377 [INFO] Loaded a total of 40 preprocessed images. Feature shape: (40, 4096)
+2026-06-12 10:44:13,377 [INFO] Training SVM with kernel='linear', C=1.0...
+2026-06-12 10:44:13,425 [INFO] SVM (linear kernel) - Accuracy: 1.0000, F1-Score: 1.0000
+2026-06-12 10:44:13,425 [INFO] Training SVM with kernel='rbf', C=1.0...
+2026-06-12 10:44:13,512 [INFO] SVM (rbf kernel) - Accuracy: 1.0000, F1-Score: 1.0000
+2026-06-12 10:44:13,513 [INFO] Selected Best Model: SVM with Linear kernel.
+2026-06-12 10:44:13,513 [INFO] 
+--- Classification Report (Best Model) ---
+2026-06-12 10:44:13,527 [INFO] 
+              precision    recall  f1-score   support
+
+         Cat       1.00      1.00      1.00        20
+         Dog       1.00      1.00      1.00        20
+
+    accuracy                           1.00        40
+   macro avg       1.00      1.00      1.00        40
+weighted avg       1.00      1.00      1.00        40
+
+2026-06-12 10:44:13,527 [INFO] --- Confusion Matrix (Best Model) ---
+2026-06-12 10:44:13,529 [INFO] 
+[[20  0]
+ [ 0 20]]
+2026-06-12 10:44:15,790 [INFO] Confusion matrix plot saved to C:\Users\ADMIN\Cats vs Dogs Classifier using SVM\screenshots\confusion_matrix.png
+2026-06-12 10:44:17,541 [INFO] Predictions visualization saved to C:\Users\ADMIN\Cats vs Dogs Classifier using SVM\screenshots\prediction_results.png
+2026-06-12 10:44:17,563 [INFO] Best trained model saved to C:\Users\ADMIN\Cats vs Dogs Classifier using SVM\models\svm_cat_dog_model.pkl

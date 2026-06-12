@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Streamlit
+.streamlit/
+
+# Models and Datasets
+# Keep directory structure but ignore data files
+dataset/**/*
+!dataset/**/.gitkeep
+models/*.pkl
+models/*.joblib
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
